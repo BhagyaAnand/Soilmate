@@ -1,6 +1,7 @@
 # SoilMate
 
 # Project Contributors
+  Bhagya Anand
+  
   Ratandeep Singh
   
-  Bhagya Anand
